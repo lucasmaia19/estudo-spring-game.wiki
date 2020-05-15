@@ -1,6 +1,5 @@
 
 ´´´
-
 @RestController
 @RequestMapping("/api/games")
 public class GameController 
@@ -37,6 +36,7 @@ public class GameController
           return gameRepository.save(gameSaved);
 }
 }
+´´´
 
 
 O metodo POST é um Http e é usado com mais frequência para **criar** novos recursos.
