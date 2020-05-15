@@ -1,5 +1,5 @@
 
-```
+```java
 @RestController
 @RequestMapping("/api/games")
 public class GameController 
