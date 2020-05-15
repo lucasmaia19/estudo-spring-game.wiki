@@ -1,4 +1,4 @@
-Validar email e telefone, ou seja, informar que email / telefone é e
+* Validar email e telefone, ou seja, informar que email / telefone é e
 analisar por meio do padrão regex se é verdadeiro ou falso
 
 ´´´
