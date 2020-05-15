@@ -2,7 +2,6 @@ Validar email e telefone, ou seja, informar que email / telefone é e
 analisar por meio do padrão regex se é verdadeiro ou falso
 
 ´´´
-
 public class TestScanner {
 	public static void main(String[] args) {
 
