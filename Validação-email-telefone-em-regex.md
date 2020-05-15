@@ -2,7 +2,7 @@ Validar email e telefone, ou seja, informar que email / telefone é e
 analisar por meio do padrão regex se é verdadeiro ou falso
 
 ´´´
-String regex = "[expressões regulares]";
+     String regex = "[expressões regulares]";
 
 Scanner scanner = new Scanner(System.in);
 System.out.println("Digite um email: ");
