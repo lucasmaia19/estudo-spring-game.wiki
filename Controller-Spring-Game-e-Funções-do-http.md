@@ -39,3 +39,7 @@ public class GameController
 }
 
 
+O metodo POST é um Http e é usado com mais frequência para **criar** novos recursos.
+O método HTTP GET é usado para **ler** (ou recuperar) uma representação de um recurso.
+O PUT é utilizado com mais frequência para recursos de **atualização**
+DELETE é usado para **excluir** um recurso identificado.
