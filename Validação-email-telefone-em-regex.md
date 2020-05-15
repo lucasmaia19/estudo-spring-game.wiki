@@ -23,3 +23,6 @@ analisar por meio do padrão regex se é verdadeiro ou falso
 		}
 		
 		scanner.close();
+
+´´´
+O método **matches** especifica uma expressão regular e **localiza o conteúdo** do objeto String em que está sendo aplicada essa expressão. Para saber se essa correspondência foi atendida ou não, é retornado um valor booleano (true ou false).
