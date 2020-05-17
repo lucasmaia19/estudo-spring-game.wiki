@@ -2,11 +2,10 @@ Validar email e telefone, ou seja, informar que email / telefone é e
 analisar por meio do padrão regex se é verdadeiro ou falso
 
 
-´´´
-   
+```  
 
 	public static void main(String[] args) {
-		String regex = "[A-Za-z]";
+		String regex = "^[_A-Za-z0-9-\\+]+(\\.[_A-Za-z0-9-]+)*@";
 		
 		Scanner scanner = new Scanner(System.in);
 		System.out.println("Digite um email: ");
@@ -24,6 +23,6 @@ analisar por meio do padrão regex se é verdadeiro ou falso
 		
 		scanner.close();
 
-´´´
+```
 Um **Pattern** define a expressão regular. Este **Pattern** permite criar um objeto **Matcher** para uma determinada sequência. Este Matcher permite executar operações de expressão regular na String.
 
