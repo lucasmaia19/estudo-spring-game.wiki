@@ -26,3 +26,38 @@ analisar por meio do padrão regex se é verdadeiro ou falso
 ```
 Um **Pattern** define a expressão regular. Este **Pattern** permite criar um objeto **Matcher** para uma determinada sequência. Este Matcher permite executar operações de expressão regular na String.
 
+
+* Validação de telefone
+
+```
+
+import java.util.Scanner;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
+
+public class RegexTest {
+		
+		public static void main(String[] args) {
+			String regex = "\\d{9}";
+			
+			Scanner scanner = new Scanner(System.in);
+			System.out.println("Digite um telefone: ");
+			String texto = scanner.next();
+
+			Pattern pattern = Pattern.compile(regex);
+			Matcher matcher = pattern.matcher(texto);
+
+
+			if (matcher.find()) {
+				System.out.println("telefone valido");
+			} else {
+				System.out.println("telefone invalido");
+			}
+			
+			scanner.close();
+
+	}
+
+}
+
+```
