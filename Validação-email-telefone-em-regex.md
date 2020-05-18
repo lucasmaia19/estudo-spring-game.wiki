@@ -29,7 +29,7 @@ Um **Pattern** define a expressão regular. Este **Pattern** permite criar um ob
 
 * Validação de telefone
 
-```
+```java
 
 import java.util.Scanner;
 import java.util.regex.Matcher;
