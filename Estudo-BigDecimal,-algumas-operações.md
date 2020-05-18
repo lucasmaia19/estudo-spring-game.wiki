@@ -1,7 +1,7 @@
 * Utilizando o objeto double a subtração nos retornara: "0.010000000000000002". 
 * Utilizando o objeto BigDecimal a subtração nos retornara um valor com mais precisão: "0.01".
 
-```
+```java
 
 import java.math.BigDecimal;
 
@@ -29,7 +29,7 @@ public class BigDecimalTest {
 ```
 
 * Fazendo algumas operações com BigDecimal.
-```
+```java
 import java.math.BigDecimal;
 
 public class BigDecimalTest {
@@ -54,7 +54,7 @@ public class BigDecimalTest {
 }
 ```
 * Comparando números se é maior ou menor em relação ao outro.
-```
+```java
 import java.math.BigDecimal;
 
 public class BigDecimalTest {
