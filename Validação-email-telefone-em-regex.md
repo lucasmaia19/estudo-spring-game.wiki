@@ -2,7 +2,7 @@ Validar email e telefone, ou seja, informar que email / telefone é e
 analisar por meio do padrão regex se é verdadeiro ou falso
 
 
-```  
+```java 
 
 	public static void main(String[] args) {
 		String regex = "^[_A-Za-z0-9-\\+]+(\\.[_A-Za-z0-9-]+)*@";
