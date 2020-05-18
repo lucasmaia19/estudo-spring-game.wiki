@@ -38,10 +38,10 @@ import java.util.regex.Pattern;
 public class RegexTest {
 		
 		public static void main(String[] args) {
-			String regex = "\\d{9}";
+			String regex = "\\d{10}";
 			
 			Scanner scanner = new Scanner(System.in);
-			System.out.println("Digite um telefone: ");
+			System.out.println("Digite um telefone com DDD: ");
 			String texto = scanner.next();
 
 			Pattern pattern = Pattern.compile(regex);
