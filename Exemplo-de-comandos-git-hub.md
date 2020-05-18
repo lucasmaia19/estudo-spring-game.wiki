@@ -11,9 +11,20 @@ git init
 ```
 git remote add origin "link Clonar ou Baixar"
 ```
-*
+* Atualizar os arquivos
+```
+git pull origin master
+```
+* Enviar arquivos
+```
+git add .
+```
 * Commitar codigo
 Digite o comando abaixo para comitar o codigo
 ```
 git commit -m "texto"
+```
+* Enviar para nosso servidor
+```
+git push
 ```
