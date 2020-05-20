@@ -93,5 +93,7 @@ where id = 'o que ira deletar'
 ```
 truncate table cursos;
 ```
-
-
+*  Relacionamento entre duas tabelas
+```
+foreign key
+```
