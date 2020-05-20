@@ -84,5 +84,14 @@ SET nome = 'HTML5'
 WHERE ID = '1'; 
 ```
 
+* Apagar linhas da minha tabela
+```
+delete from cursos
+where id = 'o que ira deletar'
+```
+* Apagar todos os registros
+```
+truncate table cursos;
+```
 
 
