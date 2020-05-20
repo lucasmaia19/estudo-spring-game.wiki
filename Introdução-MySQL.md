@@ -66,10 +66,23 @@ ADD COLUMN nomedacoluna tipodedado;
 alter table nomedatabela
 drop column nomedacoluna;
 ```
-
-
-
-
+* Bloqueia repetições 
+```
+ALTER TABLE nomedatabela
+ADD PRIMARY KEY (id);
+```
+* Atualizar ou modificar um dado
+```
+UPDATE nomedatabela
+SET ... = 'nome do que vai ser atualizado'
+WHERE ... = '...';
+``` 
+Exemplo:
+```
+UPDATE cursos
+SET nome = 'HTML5'
+WHERE ID = '1'; 
+```
 
 
 
