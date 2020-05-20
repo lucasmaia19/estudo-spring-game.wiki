@@ -28,6 +28,12 @@ altura FLOAT,
 nacionalidade VARCHAR(20)
 );
 ```
+
+
+
+
+
+
 * Tipo de dados mais comuns:
 
 INT(inteiro), FLOAT(real), BOOLEAN(logico), DATE(data/tempo), VARCHAR(texto pequeno), TEXT(texto longo), BLOB(armazena qualquer tipo de binário (imagem)), SET(defini valores).
@@ -50,6 +56,20 @@ INSERT INTO pessoas
 VALUES
 ('Lucas', '2001-03-01', 'Masculino', '72,0', '1,80', 'Americano'); 
 ```
+* Adicionar nova coluna 
+```
+ALTER TABLE nomedatabela
+ADD COLUMN nomedacoluna tipodedado;
+```
+* Deletar uma coluna
+```
+alter table nomedatabela
+drop column nomedacoluna;
+```
+
+
+
+
 
 
 
