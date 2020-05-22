@@ -97,3 +97,24 @@ truncate table cursos;
 ```
 foreign key
 ```
+Uma Foreign Key relaciona duas tabelas de acordo com seu código (id).
+
+Exemplo:
+```
+CREATE TABLE jogador (
+	id INT NOT NULL AUTO_INCREMENT,
+	selecao_id INT NOT NULL,
+	nome VARCHAR(100) NOT NULL,
+	idade INT NOT NULL,
+	PRIMARY KEY (id),
+	FOREIGN KEY (selecao_id) REFERENCES selecao (id)
+);
+```
+Depois de ter criado uma tabela "selecao", foi criado outra chamada "jogador" para poder relacionar com a tabela selecao.
+Para isso foi colocado o "FOREIGN KEY" como visto no exemplo acima. 
+
+Para eu poder chamar as 2 tabelas para comparar, utiliza o comando:
+```
+SELECT * FROM jogador JOIN selecao ON jogador.selecao_id = selecao.id;
+```
+
