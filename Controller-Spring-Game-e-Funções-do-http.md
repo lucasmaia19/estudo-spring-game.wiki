@@ -1,4 +1,7 @@
+Algumas dependências para criar API Spring Boot:
+Spring Web, MySQL Driver, Spring Data JPA, Lombok, Spring Boot DevTools.
 
+ 
 ```java
 @RestController
 @RequestMapping("/api/games")
