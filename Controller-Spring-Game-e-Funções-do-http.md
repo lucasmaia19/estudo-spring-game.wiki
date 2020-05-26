@@ -58,3 +58,22 @@ DELETE é usado para **excluir** um recurso identificado.
 
 **********
 
+## Relacionamento entre classes e tabelas. Usando JAVA, JPA, SPRING.
+* Função @OneToMany. Ela irá relacionar **cidades** com minha outra classe **editora**, trazendo **uma ou mais** **editoras**
+```java
+	@JsonIgnoreProperties({ "cidades" })
+	@OneToMany(cascade = CascadeType.ALL, mappedBy = "cidades")
+	private List<Editora> editora = new ArrayList<>();
+```
+* Função @ManyToOne. Ela irá relacionar **editora** com minha outra classe cidades, trazendo apenas **uma** **cidade**
+```java
+@JsonIgnoreProperties({ "editora" })
+	@ManyToOne
+	private Cidades cidades;
+```
+* Agora está classe **livro** irá relacionar com minha classe editora, que relaciona com minha classe cidades
+
+```java
+	@ManyToOne
+	private Editora editora; 
+```
