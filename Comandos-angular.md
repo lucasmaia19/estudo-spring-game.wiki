@@ -26,5 +26,9 @@ npm install -g json-server
 ```
 json-server --watch src/assets/data/db.json
 ```
+* Mudar meu endereço
+```
+ng serve --host 0.0.0.0 --disable-host-check
+```
 
 
