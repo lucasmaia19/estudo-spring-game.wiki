@@ -14,3 +14,17 @@ npm start
 ```
 cd nomedapasta, ou para volta na pasta anterior: cd ..
 ```
+* Rodar um projeto angular
+```
+ng serve
+```
+* Instalar o json-server
+```
+npm install -g json-server
+```
+* Rodar o json-server 
+```
+json-server --watch src/assets/data/db.json
+```
+
+
