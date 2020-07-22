@@ -30,5 +30,8 @@ json-server --watch src/assets/data/db.json
 ```
 ng serve --host 0.0.0.0 --disable-host-check
 ```
+* Iniciar Spring 
+
+java -jar target/algamoney-api-1.0.0-SNAPSHOT.jar --spring.datasource.username=lucas --spring.datasource.password=lucas
 
 
