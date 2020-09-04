@@ -17,6 +17,11 @@ git remote add origin "link Clonar ou Baixar"
 ```
 git pull origin master
 ```
+* Eliminar repositorio
+```
+rm -rf .git
+```
+```
 * Enviar arquivos
 ```
 git add .
