@@ -21,6 +21,7 @@ git pull origin master
 ```
 rm -rf .git
 ```
+git remote remove origin
 ```
 * Enviar arquivos
 ```
