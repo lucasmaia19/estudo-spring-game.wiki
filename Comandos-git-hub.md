@@ -20,7 +20,6 @@ git pull origin master
 * Eliminar repositorio
 ```
 rm -rf .git
-```
 git remote remove origin
 ```
 * Enviar arquivos
