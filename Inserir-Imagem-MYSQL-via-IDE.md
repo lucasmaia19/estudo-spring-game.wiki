@@ -1,3 +1,4 @@
+```
 use curso;
 
 drop table if exists arquivo;
@@ -32,3 +33,4 @@ INSERT INTO arquivo (nome, arquivo) VALUES ('teste', LOAD_FILE('C:/upload-mysql/
 INSERT INTO arquivo (nome, arquivo) VALUES ('teste', LOAD_FILE('C:/upload-mysql/porsche-exemplo-vermelho-950K.jpg'));
 
 select * from arquivo;
+```
