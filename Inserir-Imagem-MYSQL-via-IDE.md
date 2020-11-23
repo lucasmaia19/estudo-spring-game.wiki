@@ -14,6 +14,8 @@ DESC arquivo;
 
 select * from arquivo;
 
+-- Arquivo mysql (my.ini)
+
 SHOW VARIABLES LIKE "max_allowed_packet"; -- tamanho maximo do upload em bytes
 
 SHOW VARIABLES LIKE "secure_file_priv";   -- diretorio permitido para uplaod
